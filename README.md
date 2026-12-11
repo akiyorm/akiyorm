@@ -1,1 +1,1 @@
-![akiyorm](akiyorm-git.png)
+![akiyorm](akiyorm sign.png)
