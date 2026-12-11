@@ -1,1 +1,1 @@
-![akiyorm](akiyorm sign.png)
+![akiyorm](akiyorm-sign.png)
