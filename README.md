@@ -1,1 +1,1 @@
-[![akiyorm](akiyorm-sign.png)](https://akiyorm.dev)
+[![akiyorm](ak1-git.png)](https://akiyorm.dev)
